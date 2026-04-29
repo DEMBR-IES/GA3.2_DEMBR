@@ -1,5 +1,10 @@
 #Eje12_DEMBR
 
+import pyfiglet
+
+titulo = pyfiglet.figlet_format("Dulce Bustamante")
+print(titulo)
+
 frase = input("Introduce una frase: ")
 letra = input("Introduce una letra: ")
 contador = 0
